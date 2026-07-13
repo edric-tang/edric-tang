@@ -43,17 +43,17 @@
 
 ### 🤝 ShareThrift
 
-A full-stack MERN web application designed to encourage sustainable living by giving users a platform to lend, borrow, and discover items within their community instead of purchasing them.
+A collaborative full-stack MERN web application designed to encourage sustainable living by providing a platform where users can lend, borrow, and discover items within their community.
 
-The project focuses on creating a seamless user experience while implementing scalable backend architecture, secure authentication, and efficient data management.
+As a member of the development team, I contributed to building and refining the application while collaborating with other developers to deliver a scalable and user-friendly platform.
 
-#### ✨ Features
+#### ✨ My Contributions
 
-- 🔐 Secure user authentication and account management
-- 📦 Create, browse, and manage item listings
-- 🔎 Search and filter available items
-- 👥 Community-driven sharing platform
-- 📱 Responsive user interface across desktop and mobile devices
+- 💻 Developed features using the MERN stack
+- 🤝 Collaborated with teammates using Git and GitHub workflows
+- 🎨 Helped implement responsive user interface components
+- 🔧 Contributed to backend API development and database integration
+- 🐛 Assisted with testing, debugging, and improving application functionality
 
 #### 🛠️ Built With
 
@@ -61,5 +61,4 @@ The project focuses on creating a seamless user experience while implementing sc
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
 🔗 **Repository:** https://github.com/simnova/sharethrift
